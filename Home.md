@@ -5,6 +5,9 @@ Welcome to the wiki for the course [_Social graphs and interactions_ (02805)](ht
 The class is taught flipped classroom style, where the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the ***Before week 1*** lecture to learn more.
 
 
+**Location**
+The class is located in **B303-A43**.
+
 **Lectures**
 * **[Before week 1](https://github.com/SocialComplexityLab/socialgraphs2024/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. Most likely, this class works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.  
 
