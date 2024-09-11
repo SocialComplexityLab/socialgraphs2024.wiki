@@ -5,11 +5,10 @@ One important thing is (of course) when the various assignments are due. Below i
 * Assignment 1
   - *Posted*: During lecture 4.
   - *Due*: (find this info in the assignment itself)
-  - *Peergrading due*: (one week after the handin time)
+
 * Assignment 2
   - *Posted*: During lecture 8.
   - *Due*: (find this info in the assignment itself)
-  - *Peergrading due*: (one week after the handin time)
 
 
 # Assignment 1 & 2
