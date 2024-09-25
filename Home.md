@@ -9,6 +9,9 @@ The class is taught flipped classroom style, where the lecture and homework elem
 
 The class is located in **B303-A43**. (And remember that we start lectures Wednesday at 9am)
 
+**Assignments**
+* Assignment 1 is available [here](https://github.com/SocialComplexityLab/socialgraphs2024/blob/main/assignments/Assignment1.ipynb).
+
 **Lectures**
 
 * **[Before week 1](https://github.com/SocialComplexityLab/socialgraphs2024/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. Most likely, this class works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.  
