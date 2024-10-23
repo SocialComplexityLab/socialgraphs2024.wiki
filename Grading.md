@@ -1,4 +1,4 @@
-** How does the grade come about?**
+**How does the grade come about?**
 
 When it's time to do the grading, the TAs and I get together. And we set it up so that at least two of us look at each assignment (including the final project assignments). Then we discuss each assignment as a group and write down a numerical assessment. We also take into account the quality of your peer evaluations.
 
