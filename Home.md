@@ -11,6 +11,7 @@ The class is located in **B303-A43**. (And remember that we start lectures Wedne
 
 **Assignments**
 * Assignment 1 is available [here](https://github.com/SocialComplexityLab/socialgraphs2024/blob/main/assignments/Assignment1.ipynb).
+* Assignment 2 is available [here](https://github.com/SocialComplexityLab/socialgraphs2024/blob/main/assignments/Assignment2.ipynb).
 
 **Lectures**
 
