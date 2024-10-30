@@ -1,8 +1,8 @@
 **How does the grade come about?**
 
-When it's time to do the grading, the TAs and I get together. And we set it up so that at least two of us look at each assignment (including the final project assignments). Then we discuss each assignment as a group and write down a numerical assessment. We also take into account the quality of your peer evaluations.
+When it's time to do the grading, the TAs and I get together. And we set it up so that at least two of us look at each assignment (including the final project assignments). Then we discuss each assignment as a group and write down a numerical assessment. 
 
-Each grade is then based on those numerical assessments. The grade is a holistic evaluation of your work in the entire course, but as a rule of thumb 50% of the grade is due to Assignment 1 and 2, while the other 50% are due to your final project assignments and peer assessments.
+Each grade is then based on those numerical assessments. The grade is a holistic evaluation of your work in the entire course, but as a rule of thumb 50% of the grade is due to Assignment 1 and 2, while the other 50% are due to your final project assignments.
 
 **Guide to interpret TA and Teacher evaluations** 
 
