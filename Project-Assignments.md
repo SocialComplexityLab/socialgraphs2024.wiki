@@ -91,7 +91,7 @@ The notebook should contain the code for your analyses. We appreciate if noteboo
   - Write in more detail about your choices in data cleaning and preprocessing
   - Did you do analyses / calculate statistics that didn't make it to the main text, put them here.
 
-> Handing in the assignment: Simply upload your `.pdf` to [peergrade](http://peergrade.io/). And link to the Explainer Notebook on GitHub from the paper's method section. (we do check timestamps, so don't edit the Explainer Notebook after the handing date).
+> Handing in the assignment: Simply upload your `.pdf` to DTU Learn (just like the other assignments). And link to the Explainer Notebook on GitHub from the paper's method section. (we do check timestamps, so don't edit the Explainer Notebook after the handing date).
 > 
 
 # What we look at when we grade
