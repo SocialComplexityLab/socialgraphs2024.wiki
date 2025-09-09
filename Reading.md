@@ -2,10 +2,10 @@ If you'd like to read ahead, you can find approximate reading below
 
 
 Week 1:    
-  - ***Reading***: Network Science book, Chapter 1. You can get the whole book for free [**here**](http://barabasi.com/networksciencebook/). Or buy it at the Campus Bookstore.
+  - ***Reading***: Network Science book, Chapter 1. You can get the whole book for free [**here**](http://networksciencebook.com). Or buy it at the Campus Bookstore.
 
 Week 2:
-  - ***Reading***: Reading. Chapter 2, and 3 (section 3.1-3.7 ... the most important part is 3.1-3.4, so focus on that) of *Network Science*. You can find the entire book online [**here**](http://barabasi.com/networksciencebook/).
+  - ***Reading***: Reading. Chapter 2, and 3 (section 3.1-3.7 ... the most important part is 3.1-3.4, so focus on that) of *Network Science*. You can find the entire book online [**here**](http://networksciencebook.com).
 
 Week 3
   - ***Reading***: We will continue with *Network Science*. We start with the rest of chapter 3 with an emphasis on 3.8-3.9. Then we read Chapter 4, section 4.1 - 4.7 and Chapter 5, section 5.1 - 5.5.
